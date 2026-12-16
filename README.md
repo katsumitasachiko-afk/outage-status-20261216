@@ -29,3 +29,4 @@ Verified 2026-12-16: two runs to temp `MAKEFUN_OUTPUT_DIR`s produced identical s
 - 23 words, ASCII only, exactly one trailing LF, not whitespace-only.
 - Gate check: `in_105_137: True`, `gate_1_140: True`, `deterministic: True`.
 - Checklist phrases verbatim in entry: "3:04 AM status page", "checkout down", "Next update 3:20", "We woke the DB owner, not you.".
+- Re-verified 2026-12-16 (fresh post-badge-fix runs, sha256 match): 134 chars incl LF, 23 words, ASCII-only, 1 LF, `in_105_137: True`; criteria phrases "3:04 AM status page" and "checkout down" verbatim.
