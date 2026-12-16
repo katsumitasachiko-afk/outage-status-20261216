@@ -1,8 +1,8 @@
 # outage-status-20261216
 
-![competition](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c.svg)
-![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/katsumitasachiko-afk/outage-status-20261216/rank.svg)
-[![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/katsumitasachiko-afk/outage-status-20261216/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/katsumitasachiko-afk/outage-status-20261216/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 
 Entry for **u-tidy-panda-57-1115 — "The 3 A.M. Outage Status Page: One Calm Line"**.
 
@@ -23,4 +23,9 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py    # custom output dir
 
 ## Verification
 
-Pending first run; measured numbers are added below after verification.
+Verified 2026-12-16: two runs to temp `MAKEFUN_OUTPUT_DIR`s produced identical sha256 (deterministic).
+
+- Exact length: **134 characters including the trailing LF** (gate 1-140; checklist band 105-137).
+- 23 words, ASCII only, exactly one trailing LF, not whitespace-only.
+- Gate check: `in_105_137: True`, `gate_1_140: True`, `deterministic: True`.
+- Checklist phrases verbatim in entry: "3:04 AM status page", "checkout down", "Next update 3:20", "We woke the DB owner, not you.".
